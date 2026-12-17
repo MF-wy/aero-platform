@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aero 產品展示與詢價整合平台</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="header-top">
+        <div class="brand">
+          <span class="brand-badge">AERO</span>
+          <div>
+            <h1>Aero 產品展示與詢價整合平台</h1>
+            <p class="brand-sub">Jack 產品展示 × Merry 客戶詢價 × 共用管理後台（SPA）</p>
+          </div>
+        </div>
+        <div id="user-panel" class="user-panel"></div>
+      </div>
+
+      <nav class="nav-bar" aria-label="主要導覽">
+        <a href="#/products" data-route="products" class="nav-link active">產品展示</a>
+        <a href="#/inquiry" data-route="inquiry" class="nav-link">
+          客戶詢價 <span id="nav-draft-badge" class="nav-badge" hidden>0</span>
+        </a>
+        <a href="#/admin" data-route="admin" class="nav-link">後台管理</a>
+      </nav>
+    </div>
+  </header>
+
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <main id="app-view" class="container">
+    <section class="box"><p class="muted">頁面載入中...</p></section>
+  </main>
+
+  <footer class="app-footer">
+    <div class="footer-inner">
+      <span>Aero 整合平台 · SPA Single Page Application</span>
+      <span id="db-health-badge" class="health-badge">檢查資料庫狀態中...</span>
+    </div>
+  </footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/products.js"></script>
+  <script src="/js/inquiry.js"></script>
+  <script src="/js/admin.js"></script>
+  <script src="/js/router.js"></script>
+</body>
+</html>
